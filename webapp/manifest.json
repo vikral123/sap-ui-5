@@ -1,0 +1,7 @@
+{
+    "_version": "1.76.0",
+    "sap.app": {
+        "id": "demoui5_01",
+        "type": "application"
+    }
+}
