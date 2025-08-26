@@ -1,7 +1,41 @@
 {
-    "_version": "1.76.0",
-    "sap.app": {
-        "id": "demoui5_01",
-        "type": "application"
+  "sap.ui5": {
+    "dependencies": {
+      "minUI5Version": "1.76.0",
+      "libs": {
+        "sap.m": {},
+        "sap.tnt": {},
+        "sap.ui.layout": {}
+      }
+    },
+    "rootView": {
+      "viewName": "ui5.quickstart.view.App",
+      "type": "XML",
+      "async": true,
+      "id": "app"
+    },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "viewType": "XML",
+        "viewPath": "ui5.quickstart.view",
+        "controlId": "app",
+        "controlAggregation": "pages",
+        "async": true
+      },
+      "routes": [
+        {
+          "pattern": "",
+          "name": "app",
+          "target": "app"
+        }
+      ],
+      "targets": {
+        "app": {
+          "viewName": "App",
+          "viewLevel": 1
+        }
+      }
     }
+  }
 }

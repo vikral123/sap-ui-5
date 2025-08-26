@@ -1,0 +1,22 @@
+<mvc:View
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m"
+  controllerName="ui5.quickstart.App">
+  
+  <Page title="Test Page"/>
+<!-- Aggregation Binding -->
+<List items="{/products}">
+  <StandardListItem title="{name}" description="{price}" />
+</List>
+
+<!-- property binding -->
+<Text text="{/products/0/name}" /> 
+
+<!-- Element Binding (Context Binding) -->
+<VBox binding="{/products/0}">
+    <Text text="{name}" />
+    <Text text="{price}" />
+</VBox>
+<Text text="{= ${price} > 100 ? 'Expensive' : 'Affordable' }" />
+
+</mvc:View>
